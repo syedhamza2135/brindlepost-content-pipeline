@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+part2-video/_*
+
+# Local Claude Code harness config (machine-specific, not a deliverable)
+.claude/settings.local.json
+
+# OS cruft
+.DS_Store
+Thumbs.db

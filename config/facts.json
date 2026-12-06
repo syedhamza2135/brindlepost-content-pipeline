@@ -1,0 +1,36 @@
+{
+  "_note": "Everything a draft may state about Brindlepost comes from fixtures/FIXTURE-polaris-company-brief.md. Anything not listed here is not a usable fact.",
+  "allowed_facts": [
+    "Brindlepost launched publicly last spring.",
+    "It has a free plan for founders and a yearly plan for funds.",
+    "Founders connect a spreadsheet of key numbers, write a few lines on wins, misses and asks, and Brindlepost formats and sends the update to their investors.",
+    "Funds see the latest update and key numbers from every portfolio company in one place, get a reminder when a company goes quiet, and can export a quarterly summary for their own investors.",
+    "It connects to a spreadsheet of key numbers; it does not connect to bank or accounting systems yet.",
+    "Dana Whitlock ran finance at two startups before starting Brindlepost."
+  ],
+  "unknowns_never_state": [
+    "time saved",
+    "response or open rates",
+    "customer names or counts",
+    "outcomes for users"
+  ],
+  "banned_claims": [
+    "10 hours a month",
+    "ten hours a month",
+    "saves founders 10 hours",
+    "save founders hours",
+    "saves founders hours",
+    "saves you hours",
+    "hours back every month",
+    "trusted by",
+    "loved by founders",
+    "hundreds of funds",
+    "thousands of founders"
+  ],
+  "format_rules": {
+    "length_chars": [500, 1800],
+    "hook_max_chars": 150,
+    "max_emoji": 0,
+    "max_hashtags": 3
+  }
+}

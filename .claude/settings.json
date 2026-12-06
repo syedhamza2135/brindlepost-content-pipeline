@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(python tools/approve.py *)",
+      "Bash(python3 tools/approve.py *)",
+      "Bash(py tools/approve.py *)",
+      "Edit(./part2-posts/ready/**)",
+      "Edit(./logs/**)",
+      "Edit(./config/facts.json)",
+      "Edit(./config/banlist.json)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"${CLAUDE_PROJECT_DIR}/tools/hook_guardrail.py\""
+          }
+        ]
+      }
+    ]
+  }
+}
