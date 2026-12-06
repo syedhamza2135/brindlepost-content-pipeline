@@ -11,7 +11,7 @@ were written by First Epic for this challenge. Before starting, I searched for a
 company or founder with either name and found none (the nearest real name is Bundlepost,
 an unrelated social-media tool). Nothing here is client work, and nothing has been published.
 
-**Author:** Syed Hamza Hussnain · [github.com/syedhamza2135](https://github.com/syedhamza2135)
+**Author:** Syed Hamza Hussnain · [syedhamza.xyz](https://syedhamza.xyz) · [github.com/syedhamza2135](https://github.com/syedhamza2135)
 
 ## The short version
 
